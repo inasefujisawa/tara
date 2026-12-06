@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>タラのひみつ、たらふく召し上がれ！</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <section id="top">
+      <div class="hero">
+        <img id="hero-fish" src="images/tara.svg" alt="タラ">
+        <span id="mark">
+      </span>
+    </div>
+  </section>
+  <section id="quiz">
+    <img class="quiz-fish" src="images/tara.svg" alt="タラ">
+    <h2>タラのひげは何のため？</h2>
+    <div class="answers">
+      <button data-answer="A">A　水流</button>
+      <button data-answer="B">B　餌探し</button>
+      <button data-answer="C">C　呼吸</button>
+    </div>
+    <p id="result" role="status">
+  </p>
+  <button id="next" hidden>次へ →</button>
+</section>
+<main id="rest" hidden>
+  <img id="site-logo" src="images/logo.png" alt="たらふく食べるタラ">
+  <section id="eating">
+    <div class="sea">
+      <div class="weed w1">
+      </div>
+      <div class="weed w2">
+      </div>
+      <div id="scene">
+        <div id="tara-animation">
+          <img id="fallback" src="images/hosotara.svg" alt="細タラ">
+        </div>
+        <img id="smallfish" class="prey" src="images/smallfish.svg" alt="小魚">
+        <img id="crab" class="prey" src="images/crab.svg" alt="カニ">
+        <img id="shrimp" class="prey" src="images/shrimp.svg" alt="エビ" hidden>
+      </div>
+      <p id="load-error" role="status">
+    </p>
+  </div>
+</section>
+<section id="word">
+  <p>小魚も、エビも、カニも食べて、<br>お腹がパンパンになったタラ。</p>
+  <p>そんな姿にぴったりな言葉が……</p>
+  <img class="word-fish" src="images/futotara.svg" alt="お腹いっぱいになったタラ">
+  <h2 class="big-word">たらふく！<small>鱈腹</small>
+</h2>
+<p>漢字では「鱈腹」とも書き、お腹いっぱい食べることを意味するよ。食欲旺盛なタラの姿が由来という説もあるけれど、「足る」という言葉から生まれたという説もあるんだ。</p>
+</section>
+<section id="food">
+  <h2>たらふく食べたタラも、<br>今度は私たちの食卓へ。</h2>
+  <p>身だけでなく、卵や白子なども食べられ、さまざまな料理に使われているよ！</p>
+  <div class="food-stage">
+    <img id="last-fish" src="images/futotara.svg" alt="タラ">
+    <img id="bone" src="images/bone.svg" alt="タラの骨" hidden>
+    <div class="foods">
+      <figure>
+        <img src="images/shirako.svg" alt="">
+        <figcaption>白子</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tarako.svg" alt="">
+        <figcaption>たらこ</figcaption>
+      </figure>
+      <figure>
+        <img src="images/kamaboko.svg" alt="">
+        <figcaption>かまぼこ</figcaption>
+      </figure>
+      <figure>
+        <img src="images/burger.svg" alt="">
+        <figcaption>フィッシュバーガー</figcaption>
+      </figure>
+    </div>
+  </div>
+  <h2 class="ending">タラのこと、<br>たらふく知れたかな？</h2>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js">
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js">
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js">
+</script>
+<script src="functions.js">
+</script>
+</body>
+</html>

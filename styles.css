@@ -1,0 +1,495 @@
+* {
+  box-sizing:border-box
+}
+
+body {
+  margin:0;
+  background:#dcecf2;
+  color:#354c60;
+  font-family:"Yu Gothic",sans-serif;
+  overflow-x:hidden
+}
+
+[hidden] {
+  display:none!important
+}
+
+section {
+  min-height:100svh;
+  position:relative;
+  text-align:center;
+  padding:32px 20px
+}
+
+img {
+  display:block;
+  max-width:100%;
+  height:auto
+}
+
+h2 {
+  font-size:clamp(24px,4vw,42px)
+}
+
+p {
+  line-height:1.9;
+  max-width:620px;
+  margin:20px auto;
+  font-size:clamp(16px,2vw,20px)
+}
+
+#top,#eating {
+  height:100svh;
+  padding:0;
+  overflow:hidden
+}
+
+#top {
+  display:grid;
+  place-items:center
+}
+
+.hero {
+  position:relative;
+  width:min(65vw,680px)
+}
+
+#hero-fish {
+  width:100%;
+  transform-origin:8% 65%
+}
+
+#mark {
+  position:absolute;
+  left:7%;
+  top:68%;
+  width:24px;
+  height:24px;
+  border:2px solid #d58b56;
+  border-radius:50%;
+  opacity:0
+}
+
+#quiz {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center
+}
+
+.quiz-fish {
+  width:min(70vw,450px)
+}
+
+.answers {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center
+}
+
+button {
+  font:inherit;
+  padding:14px 24px;
+  border:1px solid #354c60;
+  border-radius:30px;
+  background:white;
+  color:inherit;
+  cursor:pointer
+}
+
+#next {
+  background:#354c60;
+  color:white
+}
+
+.sea {
+  height:100%;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(#dcecf2,#91bdce);
+  position:relative
+}
+
+#scene {
+  position:relative;
+  width:min(94vw,900px,145svh);
+  aspect-ratio: 480 / 240;
+  overflow:visible
+}
+
+#tara-animation {
+  position:absolute;
+  left:28%;
+  top:15%;
+  width:65%;
+  height:70%
+}
+
+#tara-animation svg {
+  width:100%;
+  height:100%;
+  overflow:visible
+}
+
+#fallback {
+  width:100%;
+  height:100%;
+  object-fit:contain
+}
+
+.prey {
+  position:absolute;
+  left:-20%;
+  top:70%;
+  width:12%;
+  transform:translate(-50%,-50%);
+  z-index:2
+}
+
+#crab {
+  width:15%;
+  top:88%
+}
+
+#shrimp {
+  width:12%;
+  top:80%
+}
+
+.weed {
+  position:absolute;
+  bottom:0;
+  width:40px;
+  height:23%;
+  border-radius:70% 10%;
+  background:#679a91;
+  opacity:.5;
+  transform:rotate(12deg)
+}
+
+.w1 {
+  left:8%
+}
+
+.w2 {
+  right:8%;
+  height:32%;
+  transform:rotate(-15deg)
+}
+
+#load-error {
+  position:absolute;
+  bottom:5%;
+  font-size:14px
+}
+
+#word,#food {
+  background:#f5f2e9
+}
+
+#word {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center
+}
+
+#word img {
+  width:min(70vw,460px)
+}
+
+.big-word {
+  font-size:clamp(52px,10vw,110px);
+  margin:10px
+}
+
+.big-word small {
+  display:block;
+  font-size:.4em
+}
+
+#food {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center
+}
+
+.food-stage {
+  position:relative;
+  width:min(90vw,760px);
+  min-height:260px;
+  display:grid;
+  place-items:center
+}
+
+#last-fish,#bone {
+  width:48%;
+  grid-area:1/1
+}
+
+.foods {
+  width:100%;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  align-self:end
+}
+
+.foods figure {
+  margin:0;
+  min-width:90px;
+  max-width:130px;
+  padding:8px;
+  background:#fff8;
+  border-radius:12px
+}
+
+.foods img {
+  width:100%;
+  height:75px;
+  object-fit:contain
+}
+
+.ending {
+  margin:20px 0
+}
+
+.hero {
+  transform-origin:2% 62%
+}
+
+#mark {
+  left:1.8%;
+  top:61%;
+  width:clamp(16px,3vw,30px);
+  height:auto;
+  aspect-ratio:1;
+  transform:translate(-50%,-50%)
+}
+
+.hero {
+  transform-origin:5% 62%
+}
+
+#mark {
+  left:5%;
+  top:62%;
+  width:clamp(20px,4vw,38px)
+}
+
+#tara-animation {
+  left:39%;
+  top:18%;
+  width:56%;
+  height:65%
+}
+
+#scene {
+  overflow:visible
+}
+
+#word,#food {
+  min-height:100svh;
+  height:auto
+}
+
+#food .food-stage {
+  display:flex;
+  flex-direction:column;
+  gap:18px
+}
+
+#last-fish,#bone {
+  width:48%
+}
+
+#food .foods {
+  align-self:center
+}
+
+#quiz {
+  min-height:100svh
+}
+
+#eating {
+  overflow:clip
+}
+
+#site-logo {
+  position:fixed;
+  top:12px;
+  left:16px;
+  width:clamp(64px,9vw,108px);
+  height:auto;
+  z-index:1000;
+  pointer-events:none
+}
+
+#food .foods figure {
+  flex:1 1 105px;
+  max-width:150px;
+  min-width:0;
+  padding:12px 8px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:8px
+}
+
+#food .foods img {
+  width:100%;
+  height:clamp(65px,10vw,105px);
+  object-fit:contain
+}
+
+#food .foods figcaption {
+  font-size:clamp(12px,1.6vw,16px);
+  font-weight:600
+}
+
+@media(max-width:600px) {
+  #food .foods figure {
+    flex-basis:40%
+  }
+}
+
+/* 食材を大きく表示 */
+#food .food-stage {
+  width:min(94vw,1100px);
+  gap:24px
+}
+
+#food #last-fish,#food #bone {
+  width:min(68%,650px)
+}
+
+#food .foods {
+  gap:16px
+}
+
+#food .foods figure {
+  flex:1 1 0;
+  max-width:250px;
+  padding:10px 4px;
+  background:transparent
+}
+
+#food .foods img {
+  height:clamp(110px,17vw,210px)
+}
+
+#food .foods figcaption {
+  font-size:clamp(14px,1.8vw,20px)
+}
+
+@media(max-width:600px) {
+  #food .foods figure {
+    flex:1 1 42%
+  }
+  #food .foods img {
+    height:130px
+  }
+}
+
+/* 食材ごとの透明余白を除いたSVGを、同じ正方形に最大サイズで収める */
+#food .foods figure {
+  flex:1 1 0;
+  max-width:250px;
+  min-width:0;
+  padding:8px;
+  background:#fff8;
+  border-radius:12px;
+  gap:8px
+}
+
+#food .foods img {
+  width:100%;
+  height:auto;
+  aspect-ratio:1/1;
+  object-fit:contain;
+  object-position:center
+}
+
+#food .foods figcaption {
+  min-height:2.8em;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  line-height:1.4
+}
+
+@media(max-width:600px) {
+  #food .foods figure {
+    flex:0 1 calc(50% - 8px)
+  }
+}
+
+/* 最終場面のサイズと、たらふくの説明 */
+#word .word-fish {
+  width:min(48vw,320px);
+  max-height:20svh;
+  object-fit:contain;
+  margin:4px auto
+}
+
+#word p {
+  margin:10px auto
+}
+
+#word .big-word {
+  margin:4px 0;
+  font-size:clamp(48px,8vw,88px)
+}
+
+#food .food-stage {
+  width:min(88vw,700px);
+  min-height:0;
+  gap:14px
+}
+
+#food #last-fish,#food #bone {
+  width:min(52%,350px)
+}
+
+#food .foods {
+  gap:10px
+}
+
+#food .foods figure {
+  flex:1 1 0;
+  max-width:130px;
+  padding:6px;
+  gap:4px
+}
+
+#food .foods figcaption {
+  font-size:clamp(11px,1.4vw,14px);
+  min-height:2.8em
+}
+
+#food .ending {
+  margin:16px 0
+}
+
+@media(max-width:600px) {
+  #food .foods figure {
+    flex:0 1 calc(50% - 5px);
+    max-width:110px
+  }
+}
+
+/* Avoid empty space before the word explanation. */
+#word {
+  min-height:0;
+  justify-content:flex-start;
+  padding-top:24px;
+  padding-bottom:40px
+}
+
+#word p:first-child {
+  margin-top:0
+}
+

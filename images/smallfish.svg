@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="-5 10 81 49">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #036eb8;
+      }
+
+      .cls-2 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-3 {
+        fill: #231815;
+      }
+
+      .cls-4 {
+        letter-spacing: -.18em;
+      }
+
+      .cls-5 {
+        fill: none;
+        font-family: KozGoPr6N-Regular-90ms-RKSJ-H, 'Kozuka Gothic Pr6N';
+        font-size: 12px;
+      }
+
+      .cls-6 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-7 {
+        letter-spacing: .02em;
+      }
+
+      .cls-8 {
+        letter-spacing: -.04em;
+      }
+    </style>
+  </defs>
+  <text class="cls-5" transform="translate(366.95 10.56)"><tspan x="0" y="0">/* 泡が</tspan><tspan class="cls-6" x="36.83" y="0">ぷ</tspan><tspan class="cls-4" x="47.87" y="0">く</tspan><tspan class="cls-6" x="57.71" y="0">ぷ</tspan><tspan class="cls-4" x="68.75" y="0">く</tspan><tspan x="78.59" y="0">上</tspan><tspan class="cls-2" x="90.59" y="0">が</tspan><tspan class="cls-8" x="101.87" y="0">る</tspan><tspan x="113.39" y="0" xml:space="preserve"> */</tspan><tspan x="0" y="14.4">.bubbles {</tspan><tspan x="0" y="28.8" xml:space="preserve">  position: absolute;</tspan><tspan x="0" y="43.2" xml:space="preserve">  inset: 0;</tspan><tspan x="0" y="57.6" xml:space="preserve">  pointer-events: none;</tspan><tspan x="0" y="72">}</tspan><tspan x="0" y="100.8">.bubbles span {</tspan><tspan x="0" y="115.2" xml:space="preserve">  position: absolute;</tspan><tspan x="0" y="129.6" xml:space="preserve">  bottom: -30px;</tspan><tspan x="0" y="144" xml:space="preserve">  width: 18px;</tspan><tspan x="0" y="158.4" xml:space="preserve">  height: 18px;</tspan><tspan x="0" y="172.8" xml:space="preserve">  border: 2px solid white;</tspan><tspan x="0" y="187.2" xml:space="preserve">  border-radius: 50%;</tspan><tspan x="0" y="201.6" xml:space="preserve">  animation: bubble-up 4s infinite ease-in;</tspan><tspan x="0" y="216">}</tspan><tspan x="0" y="244.8">.bubbles span:nth-child(1) {</tspan><tspan x="0" y="259.2" xml:space="preserve">  left: 10%;</tspan><tspan x="0" y="273.6" xml:space="preserve">  animation-dela</tspan><tspan class="cls-7" x="87.42" y="273.6">y</tspan><tspan x="93.69" y="273.6">: 0s;</tspan><tspan x="0" y="288">}</tspan><tspan x="0" y="316.8">.bubbles span:nth-child(2) {</tspan><tspan x="0" y="331.2" xml:space="preserve">  left: 30%;</tspan><tspan x="0" y="345.6" xml:space="preserve">  animation-dela</tspan><tspan class="cls-7" x="87.42" y="345.6">y</tspan><tspan x="93.69" y="345.6">: 1s;</tspan><tspan x="0" y="360">}</tspan><tspan x="0" y="388.8">.bubbles span:nth-child(3) {</tspan><tspan x="0" y="403.2" xml:space="preserve">  left: 50%;</tspan><tspan x="0" y="417.6" xml:space="preserve">  animation-dela</tspan><tspan class="cls-7" x="87.42" y="417.6">y</tspan><tspan x="93.69" y="417.6">: 2s;</tspan><tspan x="0" y="432">}</tspan><tspan x="0" y="460.8">.bubbles span:nth-child(4) {</tspan><tspan x="0" y="475.2" xml:space="preserve">  left: 70%;</tspan><tspan x="0" y="489.6" xml:space="preserve">  animation-dela</tspan><tspan class="cls-7" x="87.42" y="489.6">y</tspan><tspan x="93.69" y="489.6">: 0.5s;</tspan><tspan x="0" y="504">}</tspan><tspan x="0" y="532.8">.bubbles span:nth-child(5) {</tspan><tspan x="0" y="547.2" xml:space="preserve">  left: 85%;</tspan><tspan x="0" y="561.6" xml:space="preserve">  animation-dela</tspan><tspan class="cls-7" x="87.42" y="561.6">y</tspan><tspan x="93.69" y="561.6">: 1.5s;</tspan><tspan x="0" y="576">}</tspan><tspan x="0" y="604.8">.bubbles span:nth-child(6) {</tspan><tspan x="0" y="619.2" xml:space="preserve">  left: 40%;</tspan><tspan x="0" y="633.6" xml:space="preserve">  animation-dela</tspan><tspan class="cls-7" x="87.42" y="633.6">y</tspan><tspan x="93.69" y="633.6">: 2.5s;</tspan><tspan x="0" y="648">}</tspan><tspan x="0" y="676.8">@keyframes bubble-up {</tspan><tspan x="0" y="691.2" xml:space="preserve">  0% {</tspan><tspan x="0" y="705.6" xml:space="preserve">    transform: translateY(0) scale(0.5);</tspan><tspan x="0" y="720" xml:space="preserve">    opacit</tspan><tspan class="cls-7" x="44.82" y="720">y</tspan><tspan x="51.09" y="720">: 0;</tspan><tspan x="0" y="734.4" xml:space="preserve">  }</tspan><tspan x="0" y="763.2" xml:space="preserve">  30% {</tspan><tspan x="0" y="777.6" xml:space="preserve">    opacit</tspan><tspan class="cls-7" x="44.82" y="777.6">y</tspan><tspan x="51.09" y="777.6">: 1;</tspan><tspan x="0" y="792" xml:space="preserve">  }</tspan><tspan x="0" y="820.8" xml:space="preserve">  100% {</tspan><tspan x="0" y="835.2" xml:space="preserve">    transform: translateY(-350px) scale(1.3);</tspan><tspan x="0" y="849.6" xml:space="preserve">    opacit</tspan><tspan class="cls-7" x="44.82" y="849.6">y</tspan><tspan x="51.09" y="849.6">: 0;</tspan><tspan x="0" y="864" xml:space="preserve">  }</tspan><tspan x="0" y="878.4">}</tspan></text>
+  <path class="cls-1" d="M70.16,27.23c-.35-5.63-22.95-11.7-32.29-12.02-14.51-.49-27.85,14.45-27.68,14.46L1.56,21.41c-3.75-1.16.51,13.48,0,21.78-.51,8.15,7.81-5.63,7.81-5.63,0,0,1.3,15.77,26.49,15.77S70.52,32.87,70.16,27.23Z"/>
+  <circle class="cls-3" cx="56.83" cy="28.13" r="2.54"/>
+</svg>
